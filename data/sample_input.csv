@@ -1,0 +1,4 @@
+machine_type,air_temperature,process_temperature,rotational_speed,torque,tool_wear
+M,300,310,1500,40,80
+L,302,311,1350,65,220
+H,298,308,1700,32,25

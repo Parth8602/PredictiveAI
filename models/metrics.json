@@ -1,0 +1,92 @@
+{
+  "selected_model": "Histogram Gradient Boosting",
+  "threshold": 0.41331802340095497,
+  "validation": [
+    {
+      "model": "Logistic Regression",
+      "threshold": 0.9155630902983068,
+      "accuracy": 0.9626666666666667,
+      "precision": 0.4489795918367347,
+      "recall": 0.43137254901960786,
+      "f1": 0.44,
+      "roc_auc": 0.9072111936562064,
+      "pr_auc": 0.38595371653784105,
+      "confusion_matrix": [
+        [
+          1422,
+          27
+        ],
+        [
+          29,
+          22
+        ]
+      ]
+    },
+    {
+      "model": "Random Forest",
+      "threshold": 0.3165479560477968,
+      "accuracy": 0.9906666666666667,
+      "precision": 0.8627450980392157,
+      "recall": 0.8627450980392157,
+      "f1": 0.8627450980392157,
+      "roc_auc": 0.9903719942083113,
+      "pr_auc": 0.8592780223341798,
+      "confusion_matrix": [
+        [
+          1442,
+          7
+        ],
+        [
+          7,
+          44
+        ]
+      ]
+    },
+    {
+      "model": "Histogram Gradient Boosting",
+      "threshold": 0.41331802340095497,
+      "accuracy": 0.9913333333333333,
+      "precision": 0.8958333333333334,
+      "recall": 0.8431372549019608,
+      "f1": 0.8686868686868687,
+      "roc_auc": 0.9808251803136714,
+      "pr_auc": 0.8813109029471071,
+      "confusion_matrix": [
+        [
+          1444,
+          5
+        ],
+        [
+          8,
+          43
+        ]
+      ]
+    }
+  ],
+  "test": {
+    "accuracy": 0.986,
+    "precision": 0.7678571428571429,
+    "recall": 0.8431372549019608,
+    "f1": 0.8037383177570093,
+    "roc_auc": 0.9801621131544406,
+    "pr_auc": 0.8889416684578945,
+    "confusion_matrix": [
+      [
+        1436,
+        13
+      ],
+      [
+        8,
+        43
+      ]
+    ]
+  },
+  "dataset_records": 10000,
+  "positive_records": 339,
+  "split": {
+    "train": 7000,
+    "validation": 1500,
+    "test": 1500
+  },
+  "note": "Synthetic AI4I data; scores are model scores, not calibrated real-world failure probabilities."
+}
